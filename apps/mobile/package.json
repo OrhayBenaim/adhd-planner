@@ -26,7 +26,7 @@
     "@react-native-google-signin/google-signin": "^16.1.2",
     "@sentry/react-native": "~7.11.0",
     "better-auth": "1.4.9",
-    "convex": "1.32.0",
+    "convex": "1.48.0",
     "expo": "~55.0.5",
     "expo-application": "~55.0.9",
     "expo-av": "^16.0.8",
